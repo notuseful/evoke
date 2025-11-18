@@ -1,0 +1,69 @@
+# -----------------------------------------------------------------
+# 1. Dépendances et Logs (Node, NPM, Yarn, etc.)
+# -----------------------------------------------------------------
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Dépendances du module Node
+node_modules
+.DS_Store
+
+# -----------------------------------------------------------------
+# 2. Sortie de Build et Cache (Vue/Vite/TS/ESLint)
+# -----------------------------------------------------------------
+# Sorties de build (Vue, Vite)
+/dist
+/dist-ssr
+/out
+
+# Cache de test et de coverage
+/coverage
+*.tsbuildinfo
+.eslintcache
+
+# -----------------------------------------------------------------
+# 3. Fichiers Spécifiques à l'Environnement et Locaux
+# -----------------------------------------------------------------
+# Fichiers de configuration locale (qui contiennent souvent des clés)
+*.local
+
+# Variables d'environnement locales (CRITIQUE pour les secrets)
+.env
+.env.*.local
+.env.local
+
+# Fichiers de Firebase (ne jamais les pousser !)
+.firebase/
+firebase-debug.log
+firebase-secrets.json # Si vous utilisez ce format
+firestore.rules.only # Peut être ignoré s'il est auto-généré
+
+# -----------------------------------------------------------------
+# 4. Fichiers de l'Éditeur et IDE
+# -----------------------------------------------------------------
+# VS Code
+.vscode/
+!.vscode/extensions.json # Conserver les extensions suggérées
+# Autres IDE
+.idea
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# -----------------------------------------------------------------
+# 5. Tests et Captures d'Écran
+# -----------------------------------------------------------------
+# Cypress
+/cypress/videos/
+/cypress/screenshots/
+
+# Vitest
+__screenshots__/
